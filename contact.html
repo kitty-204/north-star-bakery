@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact North Star Bakery, find our location and hours, and send a preorder request or general question.">
+  <title>Contact and Preorders | North Star Bakery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <header>
+    <div class="brand">
+      <img src="images/bakery-logo_c.png" alt="North Star Bakery logo showing a brown loaf of bread with a golden wheat stalk inside it" width="150" height="128">
+      <p class="tagline">Baked by hand, shared with our neighbors.</p>
+    </div>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Our Products</a></li>
+        <li><a href="about.html">About Our Bakery</a></li>
+        <li><a href="contact.html" aria-current="page">Contact and Preorders</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <h1>Contact Us and Request a Preorder</h1>
+    <p class="intro">Have a question or want to reserve your favorite bread, pastries, or a custom cake? Fill out the form below and a member of our team will reply within one business day. There is no online payment; you will pay when you pick up your order.</p>
+
+    <div class="contact-layout">
+      <section>
+        <h2>Inquiry and Preorder Request Form</h2>
+        <p class="form-note">Fields marked (required) must be completed before you can send your request.</p>
+
+        <form action="#" method="post">
+          <fieldset>
+            <legend>Your Contact Information</legend>
+
+            <p>
+              <label for="full-name">Full name (required)</label>
+              <input type="text" id="full-name" name="full_name" autocomplete="name" minlength="2" maxlength="60" required>
+            </p>
+
+            <p>
+              <label for="email">Email address (required)</label>
+              <input type="email" id="email" name="email" autocomplete="email" placeholder="name@example.com" required>
+            </p>
+
+            <p>
+              <label for="phone">Phone number (optional, 10 digits with no spaces)</label>
+              <input type="tel" id="phone" name="phone" autocomplete="tel" pattern="[0-9]{10}" title="Enter a 10 digit phone number using numbers only, for example 6515550148">
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Request Type (required)</legend>
+
+            <div class="radio-group">
+              <div class="radio-option">
+                <input type="radio" id="type-preorder" name="request_type" value="preorder" required>
+                <label for="type-preorder">Preorder for pickup</label>
+              </div>
+
+              <div class="radio-option">
+                <input type="radio" id="type-cake" name="request_type" value="custom_cake">
+                <label for="type-cake">Custom cake or event order</label>
+              </div>
+
+              <div class="radio-option">
+                <input type="radio" id="type-question" name="request_type" value="general_question">
+                <label for="type-question">General question</label>
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset>
+            <legend>Order and Pickup Details</legend>
+
+            <p>
+              <label for="pickup-date">Preferred pickup date (for preorders and cake orders)</label>
+              <input type="date" id="pickup-date" name="pickup_date">
+            </p>
+
+            <p>
+              <label for="pickup-time">Preferred pickup time</label>
+              <select id="pickup-time" name="pickup_time">
+                <option value="">Select a pickup window</option>
+                <option value="morning">Morning (opening to 10:00 a.m.)</option>
+                <option value="midday">Midday (10:00 a.m. to 1:00 p.m.)</option>
+                <option value="afternoon">Afternoon (1:00 p.m. to closing)</option>
+              </select>
+            </p>
+
+            <p>
+              <label for="item-details">Item details or your question (required)</label>
+              <textarea id="item-details" name="item_details" rows="5" cols="50" minlength="10" maxlength="500" placeholder="Example: 2 Signature Loaves and 6 cinnamon rolls" required></textarea>
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Allergy Information</legend>
+
+            <p>
+              <label for="allergy-notes">Allergy notes, if applicable (optional)</label>
+              <textarea id="allergy-notes" name="allergy_notes" rows="3" cols="50" maxlength="300" placeholder="Example: tree nut allergy"></textarea>
+            </p>
+          </fieldset>
+
+          <button type="submit">Send My Request</button>
+        </form>
+      </section>
+
+      <div class="contact-info">
+        <section>
+          <h2>Location</h2>
+          <address>
+            <strong>North Star Bakery</strong><br>
+            1420 Maple Avenue<br>
+            Saint Paul, MN 55104<br>
+            Phone: <a href="tel:6515550148">(651) 555 0148</a><br>
+            Email: <a href="mailto:hello@northstarbakery.com">hello@northstarbakery.com</a>
+          </address>
+          <p>We are on the corner of Maple Avenue and Third Street, one block from the Maple Avenue bus stop. Free street parking and a bike rack are available out front.</p>
+        </section>
+
+        <section>
+          <h2>Hours of Operation</h2>
+          <table>
+            <caption>North Star Bakery weekly hours</caption>
+            <thead>
+              <tr>
+                <th scope="col">Day</th>
+                <th scope="col">Hours</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Monday</th>
+                <td>Closed</td>
+              </tr>
+              <tr>
+                <th scope="row">Tuesday through Friday</th>
+                <td>6:30 a.m. to 6:00 p.m.</td>
+              </tr>
+              <tr>
+                <th scope="row">Saturday</th>
+                <td>7:00 a.m. to 3:00 p.m.</td>
+              </tr>
+              <tr>
+                <th scope="row">Sunday</th>
+                <td>7:00 a.m. to 3:00 p.m.</td>
+              </tr>
+            </tbody>
+          </table>
+          <p>Preorders can be picked up any time during open hours. Custom cakes require at least 72 hours of notice.</p>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer>
+    <p>North Star Bakery, 1420 Maple Avenue, Saint Paul, MN 55104</p>
+    <p>Phone: <a href="tel:6515550148">(651) 555 0148</a> | Email: <a href="mailto:hello@northstarbakery.com">hello@northstarbakery.com</a></p>
+    <p>&copy; 2026 North Star Bakery. All rights reserved.</p>
+  </footer>
+</body>
+</html>
