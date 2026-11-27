@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -31,6 +32,37 @@
   <main id="main-content">
     <h1>Our Products</h1>
     <p class="intro">Everything we sell is baked fresh in our kitchen each morning. Prices below are general ranges and may change with the seasons. We do not offer online checkout; to reserve an item, please <a href="contact.html">submit a preorder request on our contact page</a> and pay when you pick up.</p>
+
+    <section id="preorder-planner" class="planner" aria-labelledby="planner-heading">
+      <h2 id="planner-heading">Plan Your Preorder</h2>
+      <p>Choose a category, add the items you would like, and we will save your list on this device. When you are ready, send the list to us with our preorder form.</p>
+
+      <div class="planner-layout">
+        <div class="planner-browse">
+          <h3>Browse Items</h3>
+          <div class="filter-buttons" id="category-filters" role="group" aria-label="Filter items by category"></div>
+          <p class="product-count" id="product-count" aria-live="polite"></p>
+          <ul class="product-options" id="product-options"></ul>
+          <a class="list-jump" id="list-jump" href="#list-heading" hidden>View My List</a>
+        </div>
+
+        <aside class="preorder-list" aria-labelledby="list-heading">
+          <h3 id="list-heading" tabindex="-1">My Preorder List (<span id="list-count">0</span>)</h3>
+          <div id="preorder-list-items"></div>
+          <p class="estimate">Estimated total: <strong id="preorder-total">$0.00</strong></p>
+          <p class="estimate-note">Prices are estimates. You will pay when you pick up your order.</p>
+          <p class="list-status" id="list-status" role="status" aria-live="polite"></p>
+          <div class="list-actions">
+            <a class="button-link" id="send-list-link" href="contact.html">Send My List with a Preorder</a>
+            <button type="button" class="button-secondary" id="clear-list-button">Clear List</button>
+          </div>
+        </aside>
+      </div>
+
+      <noscript>
+        <p>The preorder planner needs JavaScript. You can still <a href="contact.html">send us your order using our preorder form</a>.</p>
+      </noscript>
+    </section>
 
     <section>
       <h2>Breads</h2>

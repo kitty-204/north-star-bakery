@@ -9,6 +9,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@500;700&family=Source+Sans+3:wght@400;600&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -37,7 +38,20 @@
         <h2>Inquiry and Preorder Request Form</h2>
         <p class="form-note">Fields marked (required) must be completed before you can send your request.</p>
 
-        <form action="#" method="post">
+        <p class="welcome-note" id="welcome-back" hidden></p>
+
+        <div class="saved-list" id="saved-list-summary" hidden>
+          <h3>Items From Your Preorder List</h3>
+          <ul id="saved-list-items"></ul>
+          <p>Estimated total: <strong id="saved-list-total">$0.00</strong></p>
+          <p class="saved-list-note">We added these items to the item details box below. You can edit them before sending, or <a href="products.html">go back to change your list</a>.</p>
+          <button type="button" class="button-secondary" id="clear-saved-list">Clear Saved List</button>
+        </div>
+
+        <p class="form-status" id="form-status" role="status" tabindex="-1" hidden></p>
+        <p class="error-summary" id="error-summary" role="alert" hidden></p>
+
+        <form id="preorder-form" action="#" method="post">
           <fieldset>
             <legend>Your Contact Information</legend>
 
@@ -60,7 +74,7 @@
           <fieldset>
             <legend>Request Type (required)</legend>
 
-            <div class="radio-group">
+            <div class="radio-group" id="request-type">
               <div class="radio-option">
                 <input type="radio" id="type-preorder" name="request_type" value="preorder" required>
                 <label for="type-preorder">Preorder for pickup</label>
@@ -82,7 +96,7 @@
             <legend>Order and Pickup Details</legend>
 
             <p>
-              <label for="pickup-date">Preferred pickup date (for preorders and cake orders)</label>
+              <label for="pickup-date">Preferred pickup date (required for preorders and cake orders)</label>
               <input type="date" id="pickup-date" name="pickup_date">
             </p>
 
